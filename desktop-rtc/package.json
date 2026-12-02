@@ -1,0 +1,21 @@
+{
+  "name": "calculadora-rtc-desktop",
+  "version": "1.0.0",
+  "description": "Interface Windows para a Calculadora RTC",
+  "author": "Calculadora RTC",
+  "private": true,
+  "main": "main.cjs",
+  "scripts": {
+    "start": "electron .",
+    "package:windows": "node scripts/empacotar.cjs",
+    "installer:windows": "node scripts/instalador.cjs"
+  },
+  "devDependencies": {
+    "@electron/packager": "^20.3.1",
+    "electron": "^45.5.0",
+    "electron-builder": "^26.18.0"
+  },
+  "dependencies": {
+    "electron-updater": "^6.8.11"
+  }
+}

@@ -1,0 +1,9 @@
+.tools/
+entrega-windows/
+**/node_modules/
+**/target/
+**/build/
+**/dist/
+.env
+.env.*
+!.env.example

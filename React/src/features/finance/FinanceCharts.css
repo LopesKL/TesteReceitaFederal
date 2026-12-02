@@ -1,0 +1,219 @@
+.finance-chart,
+.finance-category-chart {
+  min-width: 0;
+  color: #142a38;
+}
+
+.finance-chart__legend {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+  margin: 0 0 12px 4px;
+  color: #657984;
+  font-size: 12px;
+}
+
+.finance-chart__legend span,
+.finance-category-chart__name {
+  display: inline-flex;
+  min-width: 0;
+  align-items: center;
+  gap: 8px;
+}
+
+.finance-chart__swatch,
+.finance-category-chart__name i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  flex: 0 0 9px;
+  border-radius: 3px;
+}
+
+.finance-chart__swatch--income {
+  background: #176b73;
+}
+
+.finance-chart__swatch--expenses {
+  background: #d6ae5b;
+}
+
+.finance-chart__canvas {
+  width: 100%;
+  overflow: hidden;
+}
+
+.finance-chart__svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+.finance-chart__gridline {
+  stroke: #e7edec;
+  stroke-dasharray: 3 5;
+  stroke-width: 1;
+}
+
+.finance-chart__axis-label,
+.finance-chart__month-label {
+  fill: #74858a;
+  font-family: inherit;
+  font-size: 11px;
+}
+
+.finance-chart__month-label {
+  fill: #536a70;
+  font-size: 12px;
+}
+
+.finance-chart__bar {
+  transition: opacity 140ms ease;
+}
+
+.finance-chart__bar:hover {
+  opacity: 0.78;
+}
+
+.finance-chart__bar--income {
+  fill: #176b73;
+}
+
+.finance-chart__bar--expenses {
+  fill: #d6ae5b;
+}
+
+.finance-chart--empty,
+.finance-category-chart--empty {
+  display: grid;
+  min-height: 180px;
+  place-items: center;
+  color: #74858a;
+  text-align: center;
+}
+
+.finance-chart--empty p,
+.finance-category-chart--empty p {
+  max-width: 28ch;
+  margin: 0;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.finance-category-chart {
+  display: grid;
+  grid-template-columns: minmax(132px, 0.75fr) minmax(0, 1.25fr);
+  align-items: center;
+  gap: 24px;
+}
+
+.finance-category-chart__visual {
+  display: grid;
+  place-items: center;
+}
+
+.finance-category-chart__svg {
+  display: block;
+  width: min(100%, 188px);
+  height: auto;
+  overflow: visible;
+}
+
+.finance-category-chart__track {
+  fill: none;
+  stroke: #edf2f0;
+  stroke-width: 16;
+}
+
+.finance-category-chart__total-label {
+  fill: #74858a;
+  font-family: inherit;
+  font-size: 10px;
+}
+
+.finance-category-chart__total-value {
+  fill: #142a38;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 650;
+}
+
+.finance-category-chart__list {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  gap: 13px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.finance-category-chart__item {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto auto;
+  align-items: center;
+  gap: 12px;
+  color: #536a70;
+  font-size: 12px;
+}
+
+.finance-category-chart__name {
+  overflow: hidden;
+}
+
+.finance-category-chart__name > span {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.finance-category-chart__amount {
+  color: #263e47;
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.finance-category-chart__percent {
+  min-width: 34px;
+  color: #89979a;
+  font-variant-numeric: tabular-nums;
+  text-align: right;
+}
+
+.finance-category-chart__ring--empty {
+  width: 92px;
+  height: 92px;
+  border: 12px solid #edf2f0;
+  border-radius: 50%;
+}
+
+@media (max-width: 580px) {
+  .finance-chart__axis-label {
+    font-size: 10px;
+  }
+
+  .finance-chart__month-label {
+    font-size: 11px;
+  }
+
+  .finance-category-chart {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 18px;
+  }
+
+  .finance-category-chart__svg {
+    width: min(100%, 164px);
+  }
+
+  .finance-category-chart__list {
+    gap: 12px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .finance-chart__bar {
+    transition: none;
+  }
+}

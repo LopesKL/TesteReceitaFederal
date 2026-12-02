@@ -1,0 +1,6 @@
+{
+  "name": "api-rtc-verificacao",
+  "private": true,
+  "scripts": { "test:openapi": "node tests/integration-tests/validar-openapi.js && node scripts/auditar-exemplos.js" },
+  "devDependencies": { "ajv": "8.17.1", "ajv-formats": "3.0.1" }
+}

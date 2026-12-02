@@ -1,0 +1,1099 @@
+{
+  "regularSimulado": {
+    "objetos": [
+      {
+        "nObj": 1,
+        "tribCalc": {
+          "IBSCBS": {
+            "CST": "200",
+            "cClassTrib": "200003",
+            "gIBSCBS": {
+              "vBC": "100.00",
+              "gIBSUF": {
+                "pIBSUF": "0.05",
+                "gRed": {
+                  "pRedAliq": "100.00",
+                  "pAliqEfet": "0.00"
+                },
+                "vIBSUF": "0.00"
+              },
+              "gIBSMun": {
+                "pIBSMun": "0.05",
+                "gRed": {
+                  "pRedAliq": "100.00",
+                  "pAliqEfet": "0.00"
+                },
+                "vIBSMun": "0.00"
+              },
+              "vIBS": "0.00",
+              "gCBS": {
+                "pCBS": "8.80",
+                "gRed": {
+                  "pRedAliq": "100.00",
+                  "pAliqEfet": "0.00"
+                },
+                "vCBS": "0.00"
+              }
+            },
+            "memoriaCalculo": {
+              "cbs": "Operação de consumo com enquadramento legal em Art. 125, tributada conforme Alíquota zero. A base de cálculo utilizada é de R$ 100,00, com alíquota de zero.",
+              "ibsUF": "Operação de consumo com enquadramento legal em Art. 125, tributada conforme Alíquota zero. A base de cálculo utilizada é de R$ 100,00, com alíquota de zero.",
+              "ibsMun": "Operação de consumo com enquadramento legal em Art. 125, tributada conforme Alíquota zero. A base de cálculo utilizada é de R$ 100,00, com alíquota de zero."
+            }
+          }
+        },
+        "calculoSimulado": true
+      }
+    ],
+    "total": {
+      "tribCalc": {
+        "IBSCBSTot": {
+          "vBCIBSCBS": "100.00",
+          "gIBS": {
+            "gIBSUF": {
+              "vDif": "0.00",
+              "vDevTrib": "0.00",
+              "vIBSUF": "0.00"
+            },
+            "gIBSMun": {
+              "vDif": "0.00",
+              "vDevTrib": "0.00",
+              "vIBSMun": "0.00"
+            },
+            "vIBS": "0.00",
+            "vCredPres": "0.00",
+            "vCredPresCondSus": "0.00"
+          },
+          "gCBS": {
+            "vDif": "0.00",
+            "vDevTrib": "0.00",
+            "vCBS": "0.00",
+            "vCredPres": "0.00",
+            "vCredPresCondSus": "0.00"
+          },
+          "gMono": {
+            "vIBSMono": "0.00",
+            "vCBSMono": "0.00",
+            "vIBSMonoReten": "0.00",
+            "vCBSMonoReten": "0.00",
+            "vIBSMonoRet": "0.00",
+            "vCBSMonoRet": "0.00"
+          }
+        }
+      }
+    }
+  },
+  "regularParcial": {
+    "objetos": [
+      {
+        "nObj": 1,
+        "estadoItem": "CALCULO_SIMULADO",
+        "tribCalc": {
+          "IBSCBS": {
+            "CST": "200",
+            "cClassTrib": "200003",
+            "gIBSCBS": {
+              "vBC": "100.00",
+              "gIBSUF": {
+                "pIBSUF": "0.05",
+                "gRed": {
+                  "pRedAliq": "100.00",
+                  "pAliqEfet": "0.00"
+                },
+                "vIBSUF": "0.00"
+              },
+              "gIBSMun": {
+                "pIBSMun": "0.05",
+                "gRed": {
+                  "pRedAliq": "100.00",
+                  "pAliqEfet": "0.00"
+                },
+                "vIBSMun": "0.00"
+              },
+              "vIBS": "0.00",
+              "gCBS": {
+                "pCBS": "8.80",
+                "gRed": {
+                  "pRedAliq": "100.00",
+                  "pAliqEfet": "0.00"
+                },
+                "vCBS": "0.00"
+              }
+            },
+            "memoriaCalculo": {
+              "cbs": "Operação de consumo com enquadramento legal em Art. 125, tributada conforme Alíquota zero. A base de cálculo utilizada é de R$ 100,00, com alíquota de zero.",
+              "ibsUF": "Operação de consumo com enquadramento legal em Art. 125, tributada conforme Alíquota zero. A base de cálculo utilizada é de R$ 100,00, com alíquota de zero.",
+              "ibsMun": "Operação de consumo com enquadramento legal em Art. 125, tributada conforme Alíquota zero. A base de cálculo utilizada é de R$ 100,00, com alíquota de zero."
+            }
+          }
+        }
+      },
+      {
+        "nObj": 2,
+        "estadoItem": "CALCULO_SIMULADO",
+        "tribCalc": {
+          "IS": {
+            "CSTIS": "000",
+            "cClassTribIS": "000001",
+            "vBCIS": "150.00",
+            "pIS": "10.00",
+            "uTrib": "LT",
+            "qTrib": "12",
+            "vIS": "15.00",
+            "memoriaCalculo": "Operação de consumo sujeita à tributação pelo Imposto Seletivo, com enquadramento legal em Art. 412, I, tributada conforme Tributação pelo Imposto Seletivo - Com Cálculo. A base de cálculo utilizada é de R$ 150,00, com alíquota ad valorem de 10,00%. A alíquota ad rem é de 0,00."
+          },
+          "IBSCBS": {
+            "CST": "000",
+            "cClassTrib": "000001",
+            "gIBSCBS": {
+              "vBC": "165.00",
+              "gIBSUF": {
+                "pIBSUF": "0.05",
+                "vIBSUF": "0.08"
+              },
+              "gIBSMun": {
+                "pIBSMun": "0.05",
+                "vIBSMun": "0.08"
+              },
+              "vIBS": "0.16",
+              "gCBS": {
+                "pCBS": "8.80",
+                "vCBS": "14.52"
+              }
+            },
+            "memoriaCalculo": {
+              "cbs": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 165,00, com alíquota de 8,80%.",
+              "ibsUF": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 165,00, com alíquota de 0,05%.",
+              "ibsMun": "Operação de consumo com enquadramento legal em LC 214/2025, tributada conforme Tributação integral. A base de cálculo utilizada é de R$ 165,00, com alíquota de 0,05%."
+            }
+          }
+        }
+      },
+      {
+        "nObj": 3,
+        "estadoItem": "CALCULO_SIMULADO",
+        "tribCalc": {
+          "IBSCBS": {
+            "CST": "200",
+            "cClassTrib": "200028",
+            "gIBSCBS": {
+              "vBC": "1200.00",
+              "gIBSUF": {
+                "pIBSUF": "0.05",
+                "gRed": {
+                  "pRedAliq": "60.00",
+                  "pAliqEfet": "0.02"
+                },
+                "vIBSUF": "0.24"
+              },
+              "gIBSMun": {
+                "pIBSMun": "0.05",
+                "gRed": {
+                  "pRedAliq": "60.00",
+                  "pAliqEfet": "0.02"
+                },
+                "vIBSMun": "0.24"
+              },
+              "vIBS": "0.48",
+              "gCBS": {
+                "pCBS": "8.80",
+                "gRed": {
+                  "pRedAliq": "60.00",
+                  "pAliqEfet": "3.52"
+                },
+                "vCBS": "42.24"
+              }
+            },
+            "memoriaCalculo": {
+              "cbs": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 1.200,00, com alíquota de 8,80%, sendo que esse regime define uma redução de 60,00% na alíquota.",
+              "ibsUF": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 1.200,00, com alíquota de 0,05%, sendo que esse regime define uma redução de 60,00% na alíquota.",
+              "ibsMun": "Operação de consumo com enquadramento legal em Art. 129, tributada conforme Alíquota reduzida em 60%. A base de cálculo utilizada é de R$ 1.200,00, com alíquota de 0,05%, sendo que esse regime define uma redução de 60,00% na alíquota."
+            }
+          }
+        }
+      },
+      {
+        "nObj": 4,
+        "estadoItem": "INCONSISTENCIA_ENTRADA",
+        "erros": [
+          {
+            "type": "/api/v1/erros/regular?codigo=REG-011",
+            "title": "NCM não vinculada",
+            "code": "REG-011",
+            "pointer": "#/itens/3/ncm",
+            "detail": "NCM de código 02013000 não vinculada à Classificação Tributária de código 200035 (CBS e IBS)"
+          }
+        ]
+      }
+    ],
+    "total": {
+      "tribCalc": {
+        "ISTot": {
+          "vIS": "15.00"
+        },
+        "IBSCBSTot": {
+          "vBCIBSCBS": "1465.00",
+          "gIBS": {
+            "gIBSUF": {
+              "vDif": "0.00",
+              "vDevTrib": "0.00",
+              "vIBSUF": "0.32"
+            },
+            "gIBSMun": {
+              "vDif": "0.00",
+              "vDevTrib": "0.00",
+              "vIBSMun": "0.32"
+            },
+            "vIBS": "0.64",
+            "vCredPres": "0.00",
+            "vCredPresCondSus": "0.00"
+          },
+          "gCBS": {
+            "vDif": "0.00",
+            "vDevTrib": "0.00",
+            "vCBS": "56.76",
+            "vCredPres": "0.00",
+            "vCredPresCondSus": "0.00"
+          },
+          "gMono": {
+            "vIBSMono": "0.00",
+            "vCBSMono": "0.00",
+            "vIBSMonoReten": "0.00",
+            "vCBSMonoReten": "0.00",
+            "vIBSMonoRet": "0.00",
+            "vCBSMonoRet": "0.00"
+          }
+        }
+      }
+    }
+  },
+  "regularNaoImplementado": {
+    "objetos": [
+      {
+        "nObj": 2,
+        "estadoItem": "NAO_IMPLEMENTADO",
+        "erros": [
+          {
+            "type": "/api/v1/erros/regular?codigo=CAL-007",
+            "title": "Classificação tributária em desenvolvimento",
+            "code": "CAL-007",
+            "pointer": "#/itens/0/cClassTrib",
+            "detail": "A classificação tributária 620001 ainda não possui tratamento tributário implementado na Calculadora. Essa funcionalidade está prevista no roadmap e será disponibilizada em versão futura."
+          }
+        ]
+      },
+      {
+        "nObj": 5,
+        "estadoItem": "CALCULADO",
+        "tribCalc": {
+          "IBSCBS": {
+            "CST": "410",
+            "cClassTrib": "410001",
+            "memoriaCalculo": {
+              "cbs": "Operação de consumo com enquadramento legal em Art. 5º, § 1º, I, tributada conforme Imunidade e não incidência. A base de cálculo utilizada é de R$ 200,00, sendo que esta operação não possui alíquota.",
+              "ibsUF": "Operação de consumo com enquadramento legal em Art. 5º, § 1º, I, tributada conforme Imunidade e não incidência. A base de cálculo utilizada é de R$ 200,00, sendo que esta operação não possui alíquota.",
+              "ibsMun": "Operação de consumo com enquadramento legal em Art. 5º, § 1º, I, tributada conforme Imunidade e não incidência. A base de cálculo utilizada é de R$ 200,00, sendo que esta operação não possui alíquota."
+            }
+          }
+        }
+      },
+      {
+        "nObj": 6,
+        "estadoItem": "CALCULO_SIMULADO",
+        "tribCalc": {
+          "IS": {
+            "CSTIS": "000",
+            "cClassTribIS": "000001",
+            "vBCIS": "200.00",
+            "pIS": "13.00",
+            "pISEspec": "21.30",
+            "adRemIS": "21.30",
+            "uTrib": "VN",
+            "qTrib": "1",
+            "vIS": "47.30",
+            "memoriaCalculo": "Operação de consumo sujeita à tributação pelo Imposto Seletivo, com enquadramento legal em Art. 412, I, tributada conforme Tributação pelo Imposto Seletivo - Com Cálculo. A base de cálculo utilizada é de R$ 200,00, com alíquota ad valorem de 13,00%. A alíquota ad rem é de 21,30."
+          },
+          "IBSCBS": {
+            "CST": "550",
+            "cClassTrib": "550001",
+            "gIBSCBS": {
+              "vBC": "247.30",
+              "gIBSUF": {
+                "pIBSUF": "0.00",
+                "vIBSUF": "0.00"
+              },
+              "gIBSMun": {
+                "pIBSMun": "0.00",
+                "vIBSMun": "0.00"
+              },
+              "vIBS": "0.00",
+              "gCBS": {
+                "pCBS": "0.00",
+                "vCBS": "0.00"
+              },
+              "gTribRegular": {
+                "CSTReg": "200",
+                "cClassTribReg": "200025",
+                "pAliqEfetRegIBSUF": "0.02",
+                "vTribRegIBSUF": "0.05",
+                "pAliqEfetRegIBSMun": "0.02",
+                "vTribRegIBSMun": "0.05",
+                "pAliqEfetRegCBS": "0.00",
+                "vTribRegCBS": "0.00"
+              }
+            },
+            "memoriaCalculo": {
+              "cbs": "Operação de consumo com enquadramento legal em Art. 82, tributada conforme Suspensão. A base de cálculo utilizada é de R$ 247,30, sendo que esta operação não possui alíquota.",
+              "ibsUF": "Operação de consumo com enquadramento legal em Art. 82, tributada conforme Suspensão. A base de cálculo utilizada é de R$ 247,30, sendo que esta operação não possui alíquota.",
+              "ibsMun": "Operação de consumo com enquadramento legal em Art. 82, tributada conforme Suspensão. A base de cálculo utilizada é de R$ 247,30, sendo que esta operação não possui alíquota."
+            }
+          }
+        }
+      }
+    ],
+    "total": {
+      "tribCalc": {
+        "ISTot": {
+          "vIS": "47.30"
+        },
+        "IBSCBSTot": {
+          "vBCIBSCBS": "247.30",
+          "gIBS": {
+            "gIBSUF": {
+              "vDif": "0.00",
+              "vDevTrib": "0.00",
+              "vIBSUF": "0.00"
+            },
+            "gIBSMun": {
+              "vDif": "0.00",
+              "vDevTrib": "0.00",
+              "vIBSMun": "0.00"
+            },
+            "vIBS": "0.00",
+            "vCredPres": "0.00",
+            "vCredPresCondSus": "0.00"
+          },
+          "gCBS": {
+            "vDif": "0.00",
+            "vDevTrib": "0.00",
+            "vCBS": "0.00",
+            "vCredPres": "0.00",
+            "vCredPresCondSus": "0.00"
+          },
+          "gMono": {
+            "vIBSMono": "0.00",
+            "vCBSMono": "0.00",
+            "vIBSMonoReten": "0.00",
+            "vCBSMonoReten": "0.00",
+            "vIBSMonoRet": "0.00",
+            "vCBSMonoRet": "0.00"
+          }
+        }
+      }
+    }
+  },
+  "regularNaoImplementadoEntrada": {
+    "id": "507f1f77bcf86cd799439011",
+    "versao": "1.0.0",
+    "dataHoraEmissao": "2027-01-01T00:00:00-03:00",
+    "municipio": 1200013,
+    "uf": "AC",
+    "itens": [
+      {
+        "numero": 2,
+        "ncm": "24021000",
+        "quantidade": 200,
+        "unidade": "VN",
+        "cst": "620",
+        "baseCalculo": 200,
+        "cClassTrib": "620001",
+        "impostoSeletivo": {
+          "cst": "000",
+          "baseCalculo": 200,
+          "quantidade": 1,
+          "unidade": "VN",
+          "impostoInformado": 0,
+          "cClassTrib": "000001"
+        },
+        "tributacaoRegular": {
+          "cst": "200",
+          "cClassTrib": "200025"
+        },
+        "aliquotasNominais": {
+          "impostoSeletivo": {
+            "adValorem": 13,
+            "adRem": 21.3
+          }
+        }
+      },
+      {
+        "numero": 5,
+        "ncm": "09024000",
+        "quantidade": 200,
+        "unidade": "VN",
+        "cst": "410",
+        "baseCalculo": 200,
+        "cClassTrib": "410001"
+      },
+      {
+        "numero": 6,
+        "ncm": "24021000",
+        "quantidade": 200,
+        "unidade": "VN",
+        "cst": "550",
+        "baseCalculo": 200,
+        "cClassTrib": "550001",
+        "impostoSeletivo": {
+          "cst": "000",
+          "baseCalculo": 200,
+          "quantidade": 1,
+          "unidade": "VN",
+          "impostoInformado": 0,
+          "cClassTrib": "000001"
+        },
+        "tributacaoRegular": {
+          "cst": "200",
+          "cClassTrib": "200025"
+        },
+        "aliquotasNominais": {
+          "cbs": 8.4,
+          "ibsEstadual": 0.05,
+          "ibsMunicipal": 0.05,
+          "impostoSeletivo": {
+            "adValorem": 13,
+            "adRem": 21.3
+          }
+        }
+      }
+    ]
+  },
+  "regularParcialInvalidoEntrada": {
+    "id": "507f1f77bcf86cd799439011",
+    "versao": "1.0.0",
+    "dataHoraEmissao": "2027-01-01T00:00:00-03:00",
+    "municipio": 1200013,
+    "uf": "AC",
+    "itens": [
+      {
+        "numero": 1,
+        "ncm": "24021000",
+        "nbs": null,
+        "quantidade": -1,
+        "unidade": "VN",
+        "cst": "0001",
+        "baseCalculo": -200,
+        "cClassTrib": "000001",
+        "impostoSeletivo": {
+          "cst": "000",
+          "baseCalculo": -200,
+          "quantidade": -1,
+          "unidade": "VN",
+          "impostoInformado": 0,
+          "cClassTrib": "0000011"
+        },
+        "aliquotasNominais": {
+          "impostoSeletivo": {
+            "adValorem": 13,
+            "adRem": 21.3
+          }
+        }
+      },
+      {
+        "numero": 2,
+        "ncm": "24021000",
+        "nbs": null,
+        "quantidade": 200,
+        "unidade": "VN",
+        "cst": "620",
+        "baseCalculo": 200,
+        "cClassTrib": "620001",
+        "impostoSeletivo": {
+          "cst": "000",
+          "baseCalculo": 200,
+          "quantidade": 1,
+          "unidade": "VN",
+          "impostoInformado": 0,
+          "cClassTrib": "000001"
+        },
+        "tributacaoRegular": {
+          "cst": "200",
+          "cClassTrib": "200025"
+        },
+        "aliquotasNominais": {
+          "impostoSeletivo": {
+            "adValorem": 13,
+            "adRem": 21.3
+          }
+        }
+      },
+      {
+        "numero": 3,
+        "ncm": "24021000",
+        "nbs": null,
+        "quantidade": 200,
+        "unidade": "VN",
+        "cst": "000",
+        "baseCalculo": 200,
+        "cClassTrib": "000002",
+        "aliquotasNominais": {
+          "cbs": 8.4,
+          "ibsEstadual": 0.05,
+          "ibsMunicipal": 0.05
+        }
+      },
+      {
+        "numero": 4,
+        "ncm": "09024000",
+        "nbs": null,
+        "quantidade": 200,
+        "unidade": "VN",
+        "cst": "200",
+        "baseCalculo": 200,
+        "cClassTrib": "200003",
+        "impostoSeletivo": {
+          "cst": "000",
+          "baseCalculo": 200,
+          "quantidade": 1,
+          "unidade": "VN",
+          "impostoInformado": 0,
+          "cClassTrib": "000001"
+        },
+        "aliquotasNominais": {
+          "cbs": 8.4,
+          "ibsEstadual": 0.05,
+          "ibsMunicipal": 0.05
+        }
+      },
+      {
+        "numero": 5,
+        "ncm": "09024000",
+        "nbs": null,
+        "quantidade": 200,
+        "unidade": "VN",
+        "cst": "410",
+        "baseCalculo": 200,
+        "cClassTrib": "410001"
+      },
+      {
+        "numero": 6,
+        "ncm": "24021000",
+        "nbs": null,
+        "quantidade": 200,
+        "unidade": "VN",
+        "cst": "550",
+        "baseCalculo": 200,
+        "cClassTrib": "550001",
+        "impostoSeletivo": {
+          "cst": "000",
+          "baseCalculo": 200,
+          "quantidade": 1,
+          "unidade": "VN",
+          "impostoInformado": 0,
+          "cClassTrib": "000001"
+        },
+        "tributacaoRegular": {
+          "cst": "200",
+          "cClassTrib": "200025"
+        },
+        "aliquotasNominais": {
+          "cbs": 8.4,
+          "ibsEstadual": 0.05,
+          "ibsMunicipal": 0.05,
+          "impostoSeletivo": {
+            "adValorem": 13,
+            "adRem": 21.3
+          }
+        }
+      }
+    ]
+  },
+  "regularParcialInvalido": {
+    "objetos": [
+      {
+        "nObj": 1,
+        "estadoItem": "INCONSISTENCIA_ENTRADA",
+        "erros": [
+          {
+            "type": "/api/v1/erros/regular?codigo=VAL-013",
+            "title": "Valor deve ser positivo ou zero",
+            "code": "VAL-013",
+            "pointer": "#/itens/0/baseCalculo",
+            "detail": "Campo 'baseCalculo' deve ser maior ou igual a 0, recebido: '-200'"
+          },
+          {
+            "type": "/api/v1/erros/regular?codigo=VAL-013",
+            "title": "Valor deve ser positivo ou zero",
+            "code": "VAL-013",
+            "pointer": "#/itens/0/impostoSeletivo.quantidade",
+            "detail": "Campo 'impostoSeletivo.quantidade' deve ser maior ou igual a 0, recebido: '-1'"
+          },
+          {
+            "type": "/api/v1/erros/regular?codigo=VAL-004",
+            "title": "Tamanho fora do intervalo permitido",
+            "code": "VAL-004",
+            "pointer": "#/itens/0/cst",
+            "detail": "Campo 'cst' tamanho deve ser entre 3 e 3, recebido: '0001'"
+          },
+          {
+            "type": "/api/v1/erros/regular?codigo=VAL-013",
+            "title": "Valor deve ser positivo ou zero",
+            "code": "VAL-013",
+            "pointer": "#/itens/0/impostoSeletivo.baseCalculo",
+            "detail": "Campo 'impostoSeletivo.baseCalculo' deve ser maior ou igual a 0, recebido: '-200'"
+          },
+          {
+            "type": "/api/v1/erros/regular?codigo=VAL-004",
+            "title": "Tamanho fora do intervalo permitido",
+            "code": "VAL-004",
+            "pointer": "#/itens/0/impostoSeletivo.cClassTrib",
+            "detail": "Campo 'impostoSeletivo.cClassTrib' tamanho deve ser entre 6 e 6, recebido: '0000011'"
+          }
+        ]
+      },
+      {
+        "nObj": 2,
+        "estadoItem": "NAO_IMPLEMENTADO",
+        "erros": [
+          {
+            "type": "/api/v1/erros/regular?codigo=CAL-007",
+            "title": "Classificação tributária em desenvolvimento",
+            "code": "CAL-007",
+            "pointer": "#/itens/1/cClassTrib",
+            "detail": "A classificação tributária 620001 ainda não possui tratamento tributário implementado na Calculadora. Essa funcionalidade está prevista no roadmap e será disponibilizada em versão futura."
+          }
+        ]
+      },
+      {
+        "nObj": 3,
+        "estadoItem": "INCONSISTENCIA_ENTRADA",
+        "erros": [
+          {
+            "type": "/api/v1/erros/regular?codigo=REG-013",
+            "title": "Dados do Imposto Seletivo não informados",
+            "code": "REG-013",
+            "pointer": "#/itens/2/impostoSeletivo",
+            "detail": "Dados do Imposto Seletivo devem ser informados para NCM 24021000 e data 2027-01-01"
+          }
+        ]
+      },
+      {
+        "nObj": 4,
+        "estadoItem": "INCONSISTENCIA_ENTRADA",
+        "erros": [
+          {
+            "type": "/api/v1/erros/regular?codigo=REG-011",
+            "title": "NCM não vinculada",
+            "code": "REG-011",
+            "pointer": "#/itens/3/ncm",
+            "detail": "NCM de código 09024000 não vinculada à Classificação Tributária de código 200003 (CBS e IBS)"
+          }
+        ]
+      },
+      {
+        "nObj": 5,
+        "estadoItem": "CALCULADO",
+        "tribCalc": {
+          "IBSCBS": {
+            "CST": "410",
+            "cClassTrib": "410001",
+            "memoriaCalculo": {
+              "cbs": "Operação de consumo com enquadramento legal em Art. 5º, § 1º, I, tributada conforme Imunidade e não incidência. A base de cálculo utilizada é de R$ 200,00, sendo que esta operação não possui alíquota.",
+              "ibsUF": "Operação de consumo com enquadramento legal em Art. 5º, § 1º, I, tributada conforme Imunidade e não incidência. A base de cálculo utilizada é de R$ 200,00, sendo que esta operação não possui alíquota.",
+              "ibsMun": "Operação de consumo com enquadramento legal em Art. 5º, § 1º, I, tributada conforme Imunidade e não incidência. A base de cálculo utilizada é de R$ 200,00, sendo que esta operação não possui alíquota."
+            }
+          }
+        }
+      },
+      {
+        "nObj": 6,
+        "estadoItem": "CALCULO_SIMULADO",
+        "tribCalc": {
+          "IS": {
+            "CSTIS": "000",
+            "cClassTribIS": "000001",
+            "vBCIS": "200.00",
+            "pIS": "13.00",
+            "pISEspec": "21.30",
+            "adRemIS": "21.30",
+            "uTrib": "VN",
+            "qTrib": "1",
+            "vIS": "47.30",
+            "memoriaCalculo": "Operação de consumo sujeita à tributação pelo Imposto Seletivo, com enquadramento legal em Art. 412, I, tributada conforme Tributação pelo Imposto Seletivo - Com Cálculo. A base de cálculo utilizada é de R$ 200,00, com alíquota ad valorem de 13,00%. A alíquota ad rem é de 21,30."
+          },
+          "IBSCBS": {
+            "CST": "550",
+            "cClassTrib": "550001",
+            "gIBSCBS": {
+              "vBC": "247.30",
+              "gIBSUF": {
+                "pIBSUF": "0.00",
+                "vIBSUF": "0.00"
+              },
+              "gIBSMun": {
+                "pIBSMun": "0.00",
+                "vIBSMun": "0.00"
+              },
+              "vIBS": "0.00",
+              "gCBS": {
+                "pCBS": "0.00",
+                "vCBS": "0.00"
+              },
+              "gTribRegular": {
+                "CSTReg": "200",
+                "cClassTribReg": "200025",
+                "pAliqEfetRegIBSUF": "0.02",
+                "vTribRegIBSUF": "0.05",
+                "pAliqEfetRegIBSMun": "0.02",
+                "vTribRegIBSMun": "0.05",
+                "pAliqEfetRegCBS": "0.00",
+                "vTribRegCBS": "0.00"
+              }
+            },
+            "memoriaCalculo": {
+              "cbs": "Operação de consumo com enquadramento legal em Art. 82, tributada conforme Suspensão. A base de cálculo utilizada é de R$ 247,30, sendo que esta operação não possui alíquota.",
+              "ibsUF": "Operação de consumo com enquadramento legal em Art. 82, tributada conforme Suspensão. A base de cálculo utilizada é de R$ 247,30, sendo que esta operação não possui alíquota.",
+              "ibsMun": "Operação de consumo com enquadramento legal em Art. 82, tributada conforme Suspensão. A base de cálculo utilizada é de R$ 247,30, sendo que esta operação não possui alíquota."
+            }
+          }
+        }
+      }
+    ],
+    "total": {
+      "tribCalc": {
+        "ISTot": {
+          "vIS": "47.30"
+        },
+        "IBSCBSTot": {
+          "vBCIBSCBS": "247.30",
+          "gIBS": {
+            "gIBSUF": {
+              "vDif": "0.00",
+              "vDevTrib": "0.00",
+              "vIBSUF": "0.00"
+            },
+            "gIBSMun": {
+              "vDif": "0.00",
+              "vDevTrib": "0.00",
+              "vIBSMun": "0.00"
+            },
+            "vIBS": "0.00",
+            "vCredPres": "0.00",
+            "vCredPresCondSus": "0.00"
+          },
+          "gCBS": {
+            "vDif": "0.00",
+            "vDevTrib": "0.00",
+            "vCBS": "0.00",
+            "vCredPres": "0.00",
+            "vCredPresCondSus": "0.00"
+          },
+          "gMono": {
+            "vIBSMono": "0.00",
+            "vCBSMono": "0.00",
+            "vIBSMonoReten": "0.00",
+            "vCBSMonoReten": "0.00",
+            "vIBSMonoRet": "0.00",
+            "vCBSMonoRet": "0.00"
+          }
+        }
+      }
+    }
+  },
+  "simplesNaoImplementado": {
+    "oper": {
+      "data": "2027-03-15",
+      "tpDoc": "55",
+      "CRT": "1"
+    },
+    "objetos": [
+      {
+        "nObj": 1,
+        "estadoItem": "NAO_IMPLEMENTADO",
+        "erros": [
+          {
+            "type": "/api/v1/erros/simples?codigo=VSN-027",
+            "title": "cClassTrib sem tratamento implementado no cálculo do Simples Nacional",
+            "code": "VSN-027",
+            "pointer": "#/itens/0/cClassTrib",
+            "detail": "A classificação tributária '620001' ainda não possui tratamento implementado no cálculo do Simples Nacional na data '2027-03-15'. Essa funcionalidade está prevista no roadmap e será disponibilizada em versão futura."
+          }
+        ]
+      },
+      {
+        "nObj": 2,
+        "estadoItem": "CALCULADO",
+        "tribCalc": {
+          "vRBSNitem": "1000.00",
+          "tpRBSN": 1,
+          "tpRBSNDescricao": "Receita bruta - interna",
+          "vBC": "1000.00",
+          "pIBSSN": "1.25",
+          "vIBSSN": "12.50",
+          "vIBSPendSusp": "0.00",
+          "pCBSSN": "2.75",
+          "vCBSSN": "27.50",
+          "vCBSPendSusp": "0.00",
+          "IS": {
+            "valor": "0.00"
+          },
+          "totalItem": "40.00",
+          "memoriaCalculo": {
+            "cbs": "Receita bruta do Simples Nacional de R$ 1.000,00 (Receita bruta - interna). A base de cálculo utilizada é de R$ 1.000,00, com alíquota efetiva de 2,75%. Valor devido de R$ 27,50 e pendente/suspenso de R$ 0,00.",
+            "ibs": "Receita bruta do Simples Nacional de R$ 1.000,00 (Receita bruta - interna). A base de cálculo utilizada é de R$ 1.000,00, com alíquota efetiva de 1,25%. Valor devido de R$ 12,50 e pendente/suspenso de R$ 0,00."
+          }
+        }
+      },
+      {
+        "nObj": 3,
+        "estadoItem": "NAO_IMPLEMENTADO",
+        "erros": [
+          {
+            "type": "/api/v1/erros/simples?codigo=VSN-027",
+            "title": "cClassTrib sem tratamento implementado no cálculo do Simples Nacional",
+            "code": "VSN-027",
+            "pointer": "#/itens/2/cClassTrib",
+            "detail": "A classificação tributária '800001' ainda não possui tratamento implementado no cálculo do Simples Nacional na data '2027-03-15'. Essa funcionalidade está prevista no roadmap e será disponibilizada em versão futura."
+          }
+        ]
+      }
+    ],
+    "total": {
+      "vRBSNtot": "1000.00",
+      "vBC": "1000.00",
+      "vIBSSNtot": "12.50",
+      "vIBSSNtotPendSusp": "0.00",
+      "vCBSSNtot": "27.50",
+      "vCBSSNtotPendSusp": "0.00",
+      "totalIs": "0.00",
+      "totalTributos": "40.00"
+    }
+  },
+  "simplesNaoImplementadoEntrada": {
+    "id": "507f1f77bcf86cd799439011",
+    "versao": "2.0.0",
+    "data": "2027-03-15",
+    "tpDoc": "55",
+    "CRT": "1",
+    "itens": [
+      {
+        "numero": 1,
+        "cAtivSN": "01",
+        "cClassTrib": "620001",
+        "baseCalculo": "-10.00",
+        "valorImpostoSeletivo": "0.00"
+      },
+      {
+        "numero": 2,
+        "cAtivSN": "01",
+        "cClassTrib": "000001",
+        "baseCalculo": "1000.00",
+        "valorImpostoSeletivo": "0.00",
+        "pIBSSN": "1.25",
+        "pCBSSN": "2.75"
+      },
+      {
+        "numero": 3,
+        "cAtivSN": "99",
+        "cClassTrib": "800001",
+        "baseCalculo": "500.00",
+        "valorImpostoSeletivo": "0.00"
+      }
+    ]
+  },
+  "simples": {
+    "oper": {
+      "data": "2027-03-15",
+      "tpDoc": "55",
+      "CRT": "1",
+      "regimeApuracao": "SN_PLENO"
+    },
+    "resolucaoAliquotas": {
+      "fatorR": true,
+      "indSublimite": false,
+      "itens": [
+        {
+          "numero": 1,
+          "cAtivSN": "01",
+          "anexoAplicado": "I",
+          "tipoAliquota": "PAR_UNICO",
+          "regraAliquota": "ANEXO_SEM_ISS",
+          "pIBSSN": "0.0129",
+          "pCBSSN": "1.1612",
+          "motivo": "RESOLVIDA",
+          "avisos": []
+        }
+      ],
+      "avisos": []
+    },
+    "objetos": [
+      {
+        "nObj": 1,
+        "estadoItem": "CALCULADO",
+        "tribCalc": {
+          "vRBSNitem": "1000.00",
+          "tpRBSN": 1,
+          "tpRBSNDescricao": "Receita bruta - interna",
+          "vBC": "1000.00",
+          "pIBSSN": "0.0129",
+          "vIBSSN": "0.13",
+          "vIBSPendSusp": "0.00",
+          "pCBSSN": "1.1612",
+          "vCBSSN": "11.61",
+          "vCBSPendSusp": "0.00",
+          "IS": {
+            "valor": "0.00"
+          },
+          "totalItem": "11.74",
+          "memoriaCalculo": {
+            "cbs": "Receita bruta do Simples Nacional de R$ 1.000,00 (Receita bruta - interna). A base de cálculo utilizada é de R$ 1.000,00, com alíquota efetiva de 1,1612%. Valor devido de R$ 11,61 e pendente/suspenso de R$ 0,00.",
+            "ibs": "Receita bruta do Simples Nacional de R$ 1.000,00 (Receita bruta - interna). A base de cálculo utilizada é de R$ 1.000,00, com alíquota efetiva de 0,0129%. Valor devido de R$ 0,13 e pendente/suspenso de R$ 0,00."
+          }
+        }
+      }
+    ],
+    "total": {
+      "vRBSNtot": "1000.00",
+      "vBC": "1000.00",
+      "vIBSSNtot": "0.13",
+      "vIBSSNtotPendSusp": "0.00",
+      "vCBSSNtot": "11.61",
+      "vCBSSNtotPendSusp": "0.00",
+      "totalIs": "0.00",
+      "totalTributos": "11.74"
+    }
+  },
+  "simplesParcial": {
+    "oper": {
+      "data": "2027-03-15",
+      "tpDoc": "55",
+      "CRT": "1",
+      "regimeApuracao": "SN_PLENO"
+    },
+    "resolucaoAliquotas": {
+      "fatorR": true,
+      "indSublimite": false,
+      "itens": [
+        {
+          "numero": 1,
+          "cAtivSN": "01",
+          "anexoAplicado": "I",
+          "tipoAliquota": "PAR_UNICO",
+          "regraAliquota": "ANEXO_SEM_ISS",
+          "pIBSSN": "0.0129",
+          "pCBSSN": "1.1612",
+          "motivo": "RESOLVIDA",
+          "avisos": []
+        },
+        {
+          "numero": 2,
+          "cAtivSN": "99",
+          "anexoAplicado": null,
+          "tipoAliquota": null,
+          "regraAliquota": null,
+          "pIBSSN": null,
+          "pCBSSN": null,
+          "motivo": "ATIVIDADE_DESCONHECIDA",
+          "avisos": []
+        },
+        {
+          "numero": 3,
+          "cAtivSN": "01",
+          "anexoAplicado": "I",
+          "tipoAliquota": "PAR_UNICO",
+          "regraAliquota": "ANEXO_SEM_ISS",
+          "pIBSSN": "0.0129",
+          "pCBSSN": "1.1612",
+          "motivo": "RESOLVIDA",
+          "avisos": []
+        }
+      ],
+      "avisos": []
+    },
+    "objetos": [
+      {
+        "nObj": 1,
+        "estadoItem": "CALCULADO",
+        "tribCalc": {
+          "vRBSNitem": "1000.00",
+          "tpRBSN": 1,
+          "tpRBSNDescricao": "Receita bruta - interna",
+          "vBC": "1000.00",
+          "pIBSSN": "0.0129",
+          "vIBSSN": "0.13",
+          "vIBSPendSusp": "0.00",
+          "pCBSSN": "1.1612",
+          "vCBSSN": "11.61",
+          "vCBSPendSusp": "0.00",
+          "IS": {
+            "valor": "0.00"
+          },
+          "totalItem": "11.74",
+          "memoriaCalculo": {
+            "cbs": "Receita bruta do Simples Nacional de R$ 1.000,00 (Receita bruta - interna). A base de cálculo utilizada é de R$ 1.000,00, com alíquota efetiva de 1,1612%. Valor devido de R$ 11,61 e pendente/suspenso de R$ 0,00.",
+            "ibs": "Receita bruta do Simples Nacional de R$ 1.000,00 (Receita bruta - interna). A base de cálculo utilizada é de R$ 1.000,00, com alíquota efetiva de 0,0129%. Valor devido de R$ 0,13 e pendente/suspenso de R$ 0,00."
+          }
+        }
+      },
+      {
+        "nObj": 2,
+        "estadoItem": "NAO_CALCULADO",
+        "motivoEstado": {
+          "codigo": "CATIVSN_DESCONHECIDO",
+          "descricao": "O código de atividade '99' não existe ou não está vigente na data do fato gerador; o IBS e a CBS do item não são calculados."
+        },
+        "tribCalc": {
+          "vRBSNitem": "1000.00",
+          "tpRBSN": 1,
+          "tpRBSNDescricao": "Receita bruta - interna"
+        }
+      },
+      {
+        "nObj": 3,
+        "estadoItem": "INCONSISTENCIA_ENTRADA",
+        "erros": [
+          {
+            "type": "/api/v1/erros/simples?codigo=VSN-020",
+            "title": "Código de Classificação Tributária (cClassTrib) ausente",
+            "code": "VSN-020",
+            "pointer": "#/itens/2/cClassTrib",
+            "detail": "O código de classificação tributária (cClassTrib) é obrigatório e não foi informado."
+          }
+        ]
+      }
+    ],
+    "total": {
+      "vRBSNtot": "2000.00",
+      "vBC": "1000.00",
+      "vIBSSNtot": "0.13",
+      "vIBSSNtotPendSusp": "0.00",
+      "vCBSSNtot": "11.61",
+      "vCBSSNtotPendSusp": "0.00",
+      "totalIs": "0.00",
+      "totalTributos": "11.74"
+    }
+  },
+  "baseNfe": {
+    "avisos": [
+      "Campo vCOFINS não compõe as bases para o ano 2027 (vigência 2026–2026) e foi ignorado no cálculo",
+      "Campo vPIS não compõe as bases para o ano 2027 (vigência 2026–2026) e foi ignorado no cálculo"
+    ],
+    "baseIS": 840,
+    "baseRG": 870,
+    "baseSN": 1060
+  },
+  "baseNfse": {
+    "avisos": [],
+    "baseRG": 80,
+    "baseSN": null,
+    "erros": []
+  },
+  "ncm": {
+    "capitulo": "Bebidas, líquidos alcoólicos e vinagres.",
+    "subitem": "Cervejas de malte.",
+    "temAliquotaAdRem": false,
+    "temAliquotaAdValorem": true,
+    "tributadoPeloImpostoSeletivo": true
+  },
+  "xmlNfe": "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\n<infNFe xmlns=\"http://www.portalfiscal.inf.br/nfe\">\n    <det nItem=\"1\">\n        <imposto>\n            <IBSCBS>\n                <CST>200</CST>\n                <cClassTrib>200003</cClassTrib>\n                <gIBSCBS>\n                    <vBC>100.00</vBC>\n                    <gIBSUF>\n                        <pIBSUF>0.05</pIBSUF>\n                        <gRed>\n                            <pRedAliq>100.00</pRedAliq>\n                            <pAliqEfet>0.00</pAliqEfet>\n                        </gRed>\n                        <vIBSUF>0.00</vIBSUF>\n                    </gIBSUF>\n                    <gIBSMun>\n                        <pIBSMun>0.05</pIBSMun>\n                        <gRed>\n                            <pRedAliq>100.00</pRedAliq>\n                            <pAliqEfet>0.00</pAliqEfet>\n                        </gRed>\n                        <vIBSMun>0.00</vIBSMun>\n                    </gIBSMun>\n                    <vIBS>0.00</vIBS>\n                    <gCBS>\n                        <pCBS>8.80</pCBS>\n                        <gRed>\n                            <pRedAliq>100.00</pRedAliq>\n                            <pAliqEfet>0.00</pAliqEfet>\n                        </gRed>\n                        <vCBS>0.00</vCBS>\n                    </gCBS>\n                </gIBSCBS>\n            </IBSCBS>\n        </imposto>\n    </det>\n    <total>\n        <IBSCBSTot>\n            <vBCIBSCBS>100.00</vBCIBSCBS>\n            <gIBS>\n                <gIBSUF>\n                    <vDif>0.00</vDif>\n                    <vDevTrib>0.00</vDevTrib>\n                    <vIBSUF>0.00</vIBSUF>\n                </gIBSUF>\n                <gIBSMun>\n                    <vDif>0.00</vDif>\n                    <vDevTrib>0.00</vDevTrib>\n                    <vIBSMun>0.00</vIBSMun>\n                </gIBSMun>\n                <vIBS>0.00</vIBS>\n                <vCredPres>0.00</vCredPres>\n                <vCredPresCondSus>0.00</vCredPresCondSus>\n            </gIBS>\n            <gCBS>\n                <vDif>0.00</vDif>\n                <vDevTrib>0.00</vDevTrib>\n                <vCBS>0.00</vCBS>\n                <vCredPres>0.00</vCredPres>\n                <vCredPresCondSus>0.00</vCredPresCondSus>\n            </gCBS>\n            <gMono>\n                <vIBSMono>0.00</vIBSMono>\n                <vCBSMono>0.00</vCBSMono>\n                <vIBSMonoReten>0.00</vIBSMonoReten>\n                <vCBSMonoReten>0.00</vCBSMonoReten>\n                <vIBSMonoRet>0.00</vIBSMonoRet>\n                <vCBSMonoRet>0.00</vCBSMonoRet>\n            </gMono>\n        </IBSCBSTot>\n    </total>\n</infNFe>\n",
+  "xmlValido": true
+}
